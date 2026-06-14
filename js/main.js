@@ -1,35 +1,3 @@
-/*function addToCart(name, price) {
-  let cart = JSON.parse(localStorage.getItem("cart")) || [];
-
-  const existingItem = cart.find(item => item.name === name);
-  if (existingItem) {
-    existingItem.qty += 1;
-  } else {
-    cart.push({ name, price, qty: 1 });
-  }
-
-  localStorage.setItem("cart", JSON.stringify(cart));
-  alert(`${name} added to cart!`);
-}
-
-document.addEventListener("DOMContentLoaded", () => {
-  const buyBtn = document.querySelector(".buy button");
-  if (buyBtn) {
-    buyBtn.addEventListener("click", () => {
-      alert("Thank you for shopping with FruitMart 🍎🍌!");
-    });
-  }
-});
-
-
-let cartCount = 0;
-
-function addToCart(fruitName) {
-  cartCount++;
-  alert(`${fruitName} added to cart! Total items: ${cartCount}`);
-}*/
-// Handle Add to Cart
-// Sample cart data — in real app, this would come from storage/backend
 let cart = [
   { id: 1, name: "Strawberry", price: 3.5, quantity: 2, img: "images/strawberry.jpg" },
   { id: 2, name: "Apple", price: 2.0, quantity: 3, img: "images/apple.jpg" },
