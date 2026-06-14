@@ -1,0 +1,59 @@
+<!-- products.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Products - FruitMart</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="logo">🍓 FruitMart</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="checkout.html" class="nav-link">Checkout</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="products-section">
+      <h2>Our Fresh Fruits</h2>
+      <div class="product-grid">
+        <div class="product-card">
+          <img src="images/strawberry.jpg" alt="Strawberry">
+          <h3>Strawberry</h3>
+          <p>$5.00 / box</p>
+           <button class="add-cart-btn" onclick="addToCart('Strawberry', 5)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="images/banana.jpg" alt="Banana">
+          <h3>Banana</h3>
+          <p>$3.00 / dozen</p>
+           <button class="add-cart-btn" onclick="addToCart('Banana', 3)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="images/mango.jpg" alt="Mango">
+          <h3>Mango</h3>
+          <p>$4.00 / piece</p>
+        <button class="add-cart-btn" onclick="addToCart('Mango', 4)">Add to Cart</button>
+        </div>
+        <div class="product-card">
+          <img src="images/apple.jpg" alt="Apple">
+          <h3>Apple</h3>
+          <p>$4.50 / piece</p>
+          <button class="add-cart-btn" onclick="addToCart('Apple', 4.5)">Add to Cart</button>
+        </div>
+
+        <!-- Add more product cards -->
+      </div>
+      <div class="cartbutton"><a href="cart.html" class="nav-link">See Cart</a></div>
+    </section>
+  </main>
+<script src="js/cart.js"></script>
+</body>
+</html>

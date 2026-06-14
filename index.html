@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FruitMart | Home</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🍓 FruitMart</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="checkout.html" class="nav-link">Checkout</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to FruitMart</h1>
+      <p>Fresh fruits delivered to your door.</p>
+      <a href="products.html" class="btn-hero">Shop Now</a>
+    </div>
+  </section>
+
+  <section class="featured-products">
+    <h2>Featured Fruits</h2>
+    <div class="product-grid">
+      <div class="product-card">
+        <img src="images/strawberry.jpg" alt="Strawberry" />
+        <h3>Strawberry</h3>
+        <p>$5.00</p>
+        <button class="add-cart-btn" onclick="addToCart('Strawberry', 5)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/banana.jpg" alt="Banana" />
+        <h3>Banana</h3>
+        <p>$3.00</p>
+        <button class="add-cart-btn" onclick="addToCart('Banana', 3)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/mango.jpg" alt="Mango" />
+        <h3>Mango</h3>
+        <p>$4.00</p>
+        <button class="add-cart-btn" onclick="addToCart('Mango', 4)">Add to Cart</button>
+      </div>
+      <div class="product-card">
+        <img src="images/apple.jpg" alt="Apple" />
+        <h3>Apple</h3>
+        <p>$4.50</p>
+        <button class="add-cart-btn" onclick="addToCart('Apple', 4.5)">Add to Cart</button>
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 FruitMart. All rights reserved.</p>
+  </footer>
+
+  <script src="js/cart.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FruitMart | Checkout</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="logo">🍓 FruitMart</div>
+    <nav class="main-nav">
+      <a href="index.html" class="nav-link">Home</a>
+      <a href="products.html" class="nav-link">Products</a>
+      <a href="cart.html" class="nav-link">Cart</a>
+      <a href="contact.html" class="nav-link">Contact</a>
+      <a href="checkout.html" class="nav-link">Checkout</a>
+    </nav>
+  </header>
+
+  <section class="checkout-section">
+    <h1>Checkout</h1>
+    <div id="checkout-total" style="font-size: 1.2em; margin-bottom: 20px; font-weight: bold;">
+    Total Amount: $0.00
+  </div>
+    <form id="checkout-form" class="checkout-form">
+      <label>
+        Full Name:
+        <input type="text" id="name" required />
+      </label>
+
+      <label>
+        Address:
+        <input type="text" id="address" required />
+      </label>
+
+      <label>
+        Email:
+        <input type="email" id="email" required />
+      </label>
+
+      <label>
+        Mobile No.
+        <input type="mob" id="mob" required />
+      </label>
+
+      <label>
+        Payment Method:
+        <select id="payment" required>
+          <option value="">-- Select --</option>
+          <option value="card">Credit/Debit Card</option>
+          <option value="cod">Cash on Delivery</option>
+        </select>
+      </label>
+
+      <button type="submit" class="btn">Place Order</button>
+    </form>
+  </section>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 FruitMart. All rights reserved.</p>
+  </footer>
+
+  <script src="js/checkout.js"></script>
+</body>
+</html>
+
